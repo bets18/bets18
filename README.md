@@ -4,7 +4,7 @@
 
 ### oi! eu sou a rafa ⋆｡˚
 
-<sub>ciência da computação · puc-rio · rio de janeiro</sub>
+<sub>ciência da computação · puc-rio</sub>
 
 faço parte do **SAIL**, o laboratório de engenharia de software e IA da puc, e sou monitora pelo programa TEPP, onde já fui monitora de programação em C, nivelamento de matemática e cálculo 1.
 
