@@ -3,7 +3,7 @@ oi! eu sou a rafa ⋆｡˚
 
 <sub>ciência da computação · puc-rio · rio de janeiro</sub>
 
-estudo ciência da computação na puc-rio e divido meu tempo entre faculdade, estágio e monitoria. faço parte do SAIL, o laboratório de engenharia de software e IA da puc, e sou monitora pelo programa TEP (já fui monitora de programação em C).
+faço parte do SAIL, o laboratório de engenharia de software e IA da puc, e sou monitora pelo programa TEPP, onde já fui monitora de programação em C, nivelamento de matemática e cálculo 1.
 
 por aqui ficam os trabalhos da faculdade e alguns projetinhos que faço por diversão ☕
 
